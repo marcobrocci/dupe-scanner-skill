@@ -1,0 +1,8 @@
+{
+  "name": "dupe-scanner",
+  "description": "Security auditor for Minecraft Paper/Folia plugins — scans Java source for item dupe exploits, economy race conditions, GUI bypasses, and destructive vulnerabilities",
+  "author": {
+    "name": "Marco Brocci",
+    "email": "marco@marcobrocci.it"
+  }
+}
